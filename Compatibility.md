@@ -12,11 +12,13 @@
 * [Rimatomics](https://steamcommunity.com/sharedfiles/filedetails/?id=1127530465): Adds a radiation suppressor, that when stacked, can completely protect a pawn from radiation. Does increase how much food they consume though.
 * [Verb Expansion Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1819780093): Currently adds only a smokepop organ, but I have lots of plans in the near future that use this mod.
 * [Prosthetic Combat Framework](https://steamcommunity.com/workshop/filedetails/?id=1826357123): Currently adds only 2 ranged weapon organs, but I have lots of plans in the near future that use this mod.
-
-<h2>Compatible</h2>
-
 * [Dub's Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268): Makes the evolved kidneys decrease how fast the thirst bar drops. Unfortunately, I cannot modify how long it takes for a pawn to get dirty/use the restroom, these stats are not easily accessible.
 * [NightVision](https://steamcommunity.com/sharedfiles/filedetails/?id=1464989530): Pawns with evolved eyes have night vision. Thus they are not adversely affected by the dark or bright light.
+
+<h2>Compatible</h2>
+<h4>Note: this section serves to list mods that people have asked for compatibility status, and have verified to work without extra patching. This section is only expanded when people request information</h4>
+
+* Empty so far
 
 <h2>Work in Progress: Assume Incompatible For Now</h2>
 
