@@ -1,6 +1,6 @@
 <h4>This serves as a more exhaustive compatibility list of mods, and what "compatibility" means for each one. </h4>
 
-<h1>Content Mods</h1>
+<h1>**Content Mods**</h1>
 
 <h2>Enhanced Compatibility (adds new organs/features)</h2>
 
@@ -15,7 +15,7 @@
 * [Dub's Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268): Makes the evolved kidneys decrease how fast the thirst bar drops. Unfortunately, I cannot modify how long it takes for a pawn to get dirty/use the restroom, these stats are not easily accessible.
 * [NightVision](https://steamcommunity.com/sharedfiles/filedetails/?id=1464989530): Pawns with evolved eyes have night vision. Thus they are not adversely affected by the dark or bright light.
 
-<h2>Compatible</h2>
+<h2>**Compatible**</h2>
 <h4>Note: this section serves to list mods that people have asked for compatibility status, and have verified to work without extra patching. This section is only expanded when people request information</h4>
 
 * Empty so far
