@@ -28,8 +28,9 @@
 
 * Nothing! (so far)
 
+<h2>Unknown</h2>
 
-
+* Multiplayer Mods: I do not have conclusive proof, but I believe that there is nothing strange that will stop multiplayer from working. However, one of the optional frameworks this mod depends on may break it. Please report with any information you can find.
 
 
 <h1>Humanoid Race Mods</h1>
