@@ -1,11 +1,43 @@
 <h4>This serves as a more exhaustive compatibility list of mods, and what "compatibility" means for each one. </h4>
 
 <h1>Content Mods</h1>
+
 <h2>Enhanced Compatibility (adds new organs/features)</h2>
 
-* [Questionable Ethics Enhanced](https://steamcommunity.com/sharedfiles/filedetails/?id=1787359789): **Highly Recommended** I work closely with KongMD on making sure our mods work well together. With QEE installed, evolved organs will no longer use my own bench, but instead use QEE's organ vat. Organs will also use QEE's nutrient solution and protein mash instead of my proteins, however they will still require mechanite slurry. My research tree is redone, with the protein research disappearing and any links to it going to QEE's protein research (you will need to now do QEE research before going down my path). The research that used to unlock the organ growing bench now unlocks nothing and is a gatekeeper to the rest of my research, but now requires QEE's organ vat research to grow, but is compensated by only taking costing 1 (yes only 1) research point.
-* [Elite Bionics Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1665403571) All evolved organs get added HP values. *Everything*. Well except the brain, which gets a new special organ that does that (normal evolved organs do not confer HP buff)
-* [The Birds and the Bees](https://steamcommunity.com/sharedfiles/filedetails/?id=751049133) Adds an evolved version of the reproductive organs. I refuse to comment on how this would actually physically look/work.
-* [Swimming Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=1542399915) Adds webbed legs that drastically increase swim speed. Note: this mod sometimes confers stuttering when you order a pawn through water, this is a known issue with Swimming Kit itself and I have no relation to it.
-*
+* [**Questionable Ethics Enhanced**](https://steamcommunity.com/sharedfiles/filedetails/?id=1787359789): **Highly Recommended** I work closely with KongMD on making sure our mods work well together. With QEE installed, evolved organs will no longer use my own bench, but instead use QEE's organ vat. Organs will also use QEE's nutrient solution and protein mash instead of my proteins, however they will still require mechanite slurry. My research tree is redone, with the protein research disappearing and any links to it going to QEE's protein research (you will need to now do QEE research before going down my path). The research that used to unlock the organ growing bench now unlocks nothing and is a gatekeeper to the rest of my research, but now requires QEE's organ vat research to grow, but is compensated by only taking costing 1 (yes only 1) research point.
+* [Elite Bionics Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1665403571): All evolved organs get added HP values. *Everything*. Well except the brain, which gets a new special organ that does that (normal evolved organs do not confer HP buff)
+* [Rah's Bionics and Surgery Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=850428056): All evolved organs must be refrigerated. I admit, this patch was slightly rushed, I should add slight rejection mechanics to all organs, but that is a bit lower on the priority list.
+* [The Birds and the Bees](https://steamcommunity.com/sharedfiles/filedetails/?id=751049133): Adds an evolved version of the reproductive organs. I refuse to comment on how this would actually physically look/work.
+* [Swimming Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=1542399915): Adds webbed legs that drastically increase swim speed. Note: this mod sometimes confers stuttering when you order a pawn through water, this is a known issue with Swimming Kit itself and I have no relation to it.
+* [Rimatomics](https://steamcommunity.com/sharedfiles/filedetails/?id=1127530465): Adds a radiation suppressor, that when stacked, can completely protect a pawn from radiation. Does increase how much food they consume though.
+* [Verb Expansion Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1819780093): Currently adds only a smokepop organ, but I have lots of plans in the near future that use this mod.
+* [Prosthetic Combat Framework](https://steamcommunity.com/workshop/filedetails/?id=1826357123): Currently adds only 2 ranged weapon organs, but I have lots of plans in the near future that use this mod.
 
+<h2>Compatible</h2>
+
+* [Dub's Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268): Makes the evolved kidneys decrease how fast the thirst bar drops. Unfortunately, I cannot modify how long it takes for a pawn to get dirty/use the restroom, these stats are not easily accessible.
+* [NightVision](https://steamcommunity.com/sharedfiles/filedetails/?id=1464989530): Pawns with evolved eyes have night vision. Thus they are not adversely affected by the dark or bright light.
+
+<h2>Work in Progress: Assume Incompatible For Now</h2>
+
+* [Combat Extended: Fast Track Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1865597143): One of my top priorities to get working, am working with the CE:FT team to write a balanced patch.
+.
+<h2>Incompatible</h2>
+
+* Nothing! (so far)
+
+<h1>Humanoid Race Mods</h1>
+
+<h2>Patched by us</h2>
+
+* [Leeani Playable Race](https://steamcommunity.com/sharedfiles/filedetails/?id=1542414306): All organs available
+* [Avali Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=1732147907): All organs available
+* [Kurin, the Three Tailed Fox](https://steamcommunity.com/sharedfiles/filedetails/?id=1662412040): All organs available
+* [Racc Race](https://steamcommunity.com/sharedfiles/filedetails/?id=940371232): All organs available
+* [Vulpine Race](https://steamcommunity.com/sharedfiles/filedetails/?id=947861311): All organs available
+* [NewRatkinPlus](https://steamcommunity.com/workshop/filedetails/?id=1578693166): All organs available
+
+<h2>Compatible Without Patches</h2>
+<h4>Note: this may be invalidated if the other mod author makes changes that break stuff (chance is low, but gotta warn you)</h4>
+
+*
