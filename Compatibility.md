@@ -18,7 +18,7 @@
 <h2>Compatible</h2>
 <h4>Note: this section serves to list mods that people have asked for compatibility status, and have verified to work without extra patching. This section is only expanded when people request information</h4>
 
-* Empty so far
+* [Dual Wield](https://steamcommunity.com/sharedfiles/filedetails/?id=1628211313): No interaction. A pawn can only use two weapons in dual wield, no matter how many arms it has. Sorry :(
 
 <h2>Work in Progress: Assume Incompatible For Now</h2>
 
