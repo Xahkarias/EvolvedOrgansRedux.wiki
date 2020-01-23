@@ -38,16 +38,19 @@
 
 <h2>Patched by us</h2>
 
-* [Leeani Playable Race](https://steamcommunity.com/sharedfiles/filedetails/?id=1542414306): All organs available
-* [Avali Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=1732147907): All organs available
-* [Kurin, the Three Tailed Fox](https://steamcommunity.com/sharedfiles/filedetails/?id=1662412040): All organs available
-* [Racc Race](https://steamcommunity.com/sharedfiles/filedetails/?id=940371232): All organs available
-* [Vulpine Race](https://steamcommunity.com/sharedfiles/filedetails/?id=947861311): All organs available
-* [NewRatkinPlus](https://steamcommunity.com/workshop/filedetails/?id=1578693166): All organs available
-* [Yabils: Space Gremlins](https://steamcommunity.com/sharedfiles/filedetails/?id=1711219414): All organs available
-* [Logann Race](https://steamcommunity.com/sharedfiles/filedetails/?id=1120946454): All organs available
-* [Lizardmen](https://steamcommunity.com/sharedfiles/filedetails/?id=1710060170): All organs available
-* [Dragonian](https://steamcommunity.com/sharedfiles/filedetails/?id=1632800575): All organs available
+* [Leeani Playable Race](https://steamcommunity.com/sharedfiles/filedetails/?id=1542414306)
+* [Avali Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=1732147907)
+* [Kurin, the Three Tailed Fox](https://steamcommunity.com/sharedfiles/filedetails/?id=1662412040)
+* [Racc Race](https://steamcommunity.com/sharedfiles/filedetails/?id=940371232)
+* [Vulpine Race](https://steamcommunity.com/sharedfiles/filedetails/?id=947861311)
+* [NewRatkinPlus](https://steamcommunity.com/workshop/filedetails/?id=1578693166)
+* [Yabils: Space Gremlins](https://steamcommunity.com/sharedfiles/filedetails/?id=1711219414)
+* [Logann Race](https://steamcommunity.com/sharedfiles/filedetails/?id=1120946454)
+* [Lizardmen](https://steamcommunity.com/sharedfiles/filedetails/?id=1710060170)
+* [Dragonian](https://steamcommunity.com/sharedfiles/filedetails/?id=1632800575)
+* [Zabrak Race](https://steamcommunity.com/sharedfiles/filedetails/?id=915345933)
+* [The Drow Race](https://steamcommunity.com/sharedfiles/filedetails/?id=1576667416)
+* [Orassans](https://steamcommunity.com/sharedfiles/filedetails/?id=1416483638)
 
 <h2>Compatible Without Patches: Validated by us</h2>
 <h4>Note: this may be invalidated if the other mod author makes changes that break stuff (chance is low, but gotta warn you). Also, many other race mods fall under the compatible without patches category, but these are ones that we have personally tested.</h4>
