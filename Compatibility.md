@@ -58,3 +58,4 @@
 * [Lord of the Rims - Elves](https://steamcommunity.com/sharedfiles/filedetails/?id=1400234784)
 * [Lord of the Rims - Dwarves](https://steamcommunity.com/sharedfiles/filedetails/?id=1400238872)
 * [Lord of the Rims - Hobbits](https://steamcommunity.com/sharedfiles/filedetails/?id=1400227853)
+* [Astoriel](https://steamcommunity.com/workshop/filedetails/?id=1342510409)
