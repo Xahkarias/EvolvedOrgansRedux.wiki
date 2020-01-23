@@ -11,5 +11,5 @@ These collection of pages will contain FAQ, elaborations on the mod content itse
 
 * Xahkarias: Original creator and contributor
 * Jetharius: Co-author and contributor
-* KongMD: Big help with questions and syntax
+* KongMD: Big help with questions
 * All the modders who make the frameworks that made this mod possible
