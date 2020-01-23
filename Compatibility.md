@@ -10,8 +10,8 @@
 * [The Birds and the Bees](https://steamcommunity.com/sharedfiles/filedetails/?id=751049133): Adds an evolved version of the reproductive organs. I refuse to comment on how this would actually physically look/work.
 * [Swimming Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=1542399915): Adds webbed legs that drastically increase swim speed. Note: this mod sometimes confers stuttering when you order a pawn through water, this is a known issue with Swimming Kit itself and I have no relation to it.
 * [Rimatomics](https://steamcommunity.com/sharedfiles/filedetails/?id=1127530465): Adds a radiation suppressor, that when stacked, can completely protect a pawn from radiation. Does increase how much food they consume though.
-* [Verb Expansion Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1819780093): Currently adds only a smokepop organ, but I have lots of plans in the near future that use this mod.
-* [Prosthetic Combat Framework](https://steamcommunity.com/workshop/filedetails/?id=1826357123): Currently adds only 2 ranged weapon organs, but I have lots of plans in the near future that use this mod.
+* [Verb Expansion Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1819780093): Currently adds only a smokepop organ, but **I have lots of plans in the near future that use this mod.**
+* [Prosthetic Combat Framework](https://steamcommunity.com/workshop/filedetails/?id=1826357123): Currently adds only 2 ranged weapon organs, but **I have lots of plans in the near future that use this mod.**
 * [Dub's Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268): Makes the evolved kidneys decrease how fast the thirst bar drops. Unfortunately, I cannot modify how long it takes for a pawn to get dirty/use the restroom, these stats are not easily accessible.
 * [NightVision](https://steamcommunity.com/sharedfiles/filedetails/?id=1464989530): Pawns with evolved eyes have night vision. Thus they are not adversely affected by the dark or bright light.
 
@@ -19,7 +19,7 @@
 <h4>Note: this section serves to list mods that people have asked for compatibility status, and have verified to work without extra patching. This section is only expanded when people request information</h4>
 
 * [Dual Wield](https://steamcommunity.com/sharedfiles/filedetails/?id=1628211313): No interaction. A pawn can only use two weapons in dual wield, no matter how many arms it has. Sorry :(
-* [A Dog Said](https://steamcommunity.com/sharedfiles/filedetails/?id=746425621): No interaction. _yet_
+* [A Dog Said](https://steamcommunity.com/sharedfiles/filedetails/?id=746425621): No interaction. **_yet_**
 
 <h2>Work in Progress: Assume Incompatible For Now</h2>
 
