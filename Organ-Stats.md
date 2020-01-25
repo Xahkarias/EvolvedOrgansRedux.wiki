@@ -57,9 +57,10 @@ Note: Carrying capacity is sometimes bugged, I recommend getting a mod to fix it
 * Venomous Fangs: adds a poisonous bite
 
 <h4>Sternum</h4>
+
 * Shrouding Spore Cyst **[VEF]**: multi-use smokepop belt 
 
-<h2>Skeletal Parts / Skin</h2>
+<h2>Skeletal Parts</h2>
 <h4>Skull</h4>
 
 * Interference Shielding: Immunity to psychic effects
@@ -68,3 +69,9 @@ Note: Carrying capacity is sometimes bugged, I recommend getting a mod to fix it
 <h4>Ribcage</h4>
 
 * Calcium-Alloy Ribcage: Medium armor buffs
+
+<h4>Skeleton / Skin (applies on torso)</h4>
+
+* Multilayered Dermal Plating: Medium armor buffs, +slight insulation against cold and heat
+* Flame Retardant Skin: Light armor buffs, -85% flammability, very high heat insulation
+* Variable Insultion Skin: Light armor, moderate hot and cold insulation
