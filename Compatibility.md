@@ -9,7 +9,7 @@
   * Evolved organs will no longer use my own bench, but instead use QEE's organ vat. 
   * Organs will also use QEE's nutrient solution and protein mash instead of my proteins, however they will still require mechanite slurry. 
   * My research tree is redone, with the protein research disappearing and any links to it going to QEE's protein research (you will need to now do QEE research before going down my path). The research that used to unlock the organ growing bench now unlocks nothing and is a gatekeeper to the rest of my research, but now requires QEE's organ vat research to grow, but is compensated by only taking costing 1 (yes only 1) research point.
-  * Pawns cloned in QEE via the genome sequencer can be created with Evolved Organs if the original owner of the genome had them.
+  * Pawns with evolved organs will have those organs preserved in their genome template, so that future clones will have those organs.
 
 <h2>Enhanced Compatibility (adds new organs/features)</h2>
 
