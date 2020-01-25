@@ -9,8 +9,9 @@
 <h2>High Synergy</h2>
 
 * [**Questionable Ethics Enhanced**](https://steamcommunity.com/sharedfiles/filedetails/?id=1787359789): **Highly Recommended** We work closely with KongMD on making sure our mods work well together. With QEE installed: 
-  * Evolved organs will no longer use my own bench, but instead use QEE's organ vat. 
+  * Evolved organs will no longer use my own bench, but instead use QEE's organ vat for growing. 
   * Organs will also use QEE's nutrient solution and protein mash instead of my proteins, however they will still require mechanite slurry. 
+  * QEE's protein mash gets a new recipe to create with humanoid meat that is more efficient than the normal recipe
   * My research tree is redone, with the protein research disappearing and any links to it going to QEE's protein research (you will need to now do QEE research before going down my path). The research that used to unlock the organ growing bench now unlocks nothing and is a gatekeeper to the rest of my research, but now requires QEE's organ vat research to grow, but is compensated by only taking costing 1 (yes only 1) research point.
   * Pawns with evolved organs will have those organs preserved in their genome template, so that future clones will have those organs.
 
