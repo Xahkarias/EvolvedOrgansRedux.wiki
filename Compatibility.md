@@ -52,6 +52,7 @@
 * [Zabrak Race](https://steamcommunity.com/sharedfiles/filedetails/?id=915345933)
 * [The Drow Race](https://steamcommunity.com/sharedfiles/filedetails/?id=1576667416)
 * [Orassans](https://steamcommunity.com/sharedfiles/filedetails/?id=1416483638)
+* [Oni of the Rim](https://steamcommunity.com/sharedfiles/filedetails/?id=1632244750)
 
 <h2>Compatible Without Patches: Validated by us</h2>
 <h4>Note: this may be invalidated if the other mod author makes changes that break stuff (chance is low, but gotta warn you). Also, many other race mods fall under the compatible without patches category, but these are ones that we have personally tested.</h4>
