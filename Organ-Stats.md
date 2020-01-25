@@ -55,3 +55,16 @@ Note: Carrying capacity is sometimes bugged, I recommend getting a mod to fix it
 
 * Distendable Jaw: +80% efficiency, eat 70% faster, +5% social impact
 * Venomous Fangs: adds a poisonous bite
+
+<h4>Sternum</h4>
+* Shrouding Spore Cyst **[VEF]**: multi-use smokepop belt 
+
+<h2>Skeletal Parts / Skin</h2>
+<h4>Skull</h4>
+
+* Interference Shielding: Immunity to psychic effects
+* Cranial Plating: Small armor buffs
+
+<h4>Ribcage</h4>
+
+* Calcium-Alloy Ribcage: Medium armor buffs
