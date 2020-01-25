@@ -2,13 +2,17 @@
 
 <h1>Content Mods</h1>
 
-<h2>Enhanced Compatibility (adds new organs/features)</h2>
+
+<h2>High Synergy</h2>
 
 * [**Questionable Ethics Enhanced**](https://steamcommunity.com/sharedfiles/filedetails/?id=1787359789): **Highly Recommended** We work closely with KongMD on making sure our mods work well together. With QEE installed: 
   * Evolved organs will no longer use my own bench, but instead use QEE's organ vat. 
   * Organs will also use QEE's nutrient solution and protein mash instead of my proteins, however they will still require mechanite slurry. 
   * My research tree is redone, with the protein research disappearing and any links to it going to QEE's protein research (you will need to now do QEE research before going down my path). The research that used to unlock the organ growing bench now unlocks nothing and is a gatekeeper to the rest of my research, but now requires QEE's organ vat research to grow, but is compensated by only taking costing 1 (yes only 1) research point.
   * Pawns cloned in QEE via the genome sequencer can be created with Evolved Organs if the original owner of the genome had them.
+
+<h2>Enhanced Compatibility (adds new organs/features)</h2>
+
 * [Humanoid Races Framework 2.0](https://steamcommunity.com/workshop/filedetails/?id=839005762): Some humanoid races are compatible out of the gate, but this is only if the race is not that different from a normal pawn. Any other races will have to be patched. Scroll down for individual race compatibility.
 * [Elite Bionics Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1665403571): All evolved organs get added HP values. *Everything*. Well except the brain, which gets a new special organ that does that (normal evolved organs do not confer HP buff)
 * [Rah's Bionics and Surgery Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=850428056): All evolved organs must be refrigerated. I admit, this patch was slightly rushed, I should add slight rejection mechanics to all organs, but that is a bit lower on the priority list.
