@@ -1,4 +1,5 @@
 This page contains the stats for each organ [This indicates what mod you need running with mine in order to enable it]
+<h4>Note that all parts get extra hp when used with **[Elite Bionics Framework]**, but I will refrain from putting them here for levity.</h4>
 <h2>Arms (that's what you are here for right?)</h2>
 <h4>Note on arms: All arms have an efficiency stat of 100%, the added manipulation stat is what actually affects your pawn. In essence, while their stats may look different any two arms will have the same manipulation stat, whether primary or secondary, if they are the same type. All arms that are not a gun add a small buff to melee weapon attack speed in order to simulate more arms = more attacks.
 </h4>
@@ -19,6 +20,11 @@ This page contains the stats for each organ [This indicates what mod you need ru
 * Multichamber Stomach: +80% efficiency, 20% slower hunger fall rate, immunity to food poisoning.
 * Quadlobe Liver: +80% efficiency, +10% immunity gain speed, 10% slower rest fall rate.
 
+<h4>Brain</h4>
+
+* Neural Hyperthreader: +20% skill xp gain, -25 mental break threshold, +25% global workspeed, +15% research speed, +10% medical tend quality
+* Butcher's Nails: +10% melee dodge and hit change, -30% melee cooldown, -15% aiming delay, +5 mental break threshold (this is bad), removes negotiation ability and social impact. Pawn also can go berserk out of nowhere. Use with caution.
+
 <h2>Other Vanilla Organs</h2>
 
 * Multispectrum Eye: +80% efficiency, -10% aiming delay, +2% shooting accuracy (per eye). With **[Nightvision]** these provide full nightvision without photo-sensitivity.
@@ -37,6 +43,15 @@ Note: Carrying capacity is sometimes bugged, I recommend getting a mod to fix it
 <h4>Tail</h4>
 
 * Serrated Stinger Tail: As a medium damage melee attack
-* Manipulator Tail: Acts like a 60% efficient arm
+* Manipulator Tail: Acts like a 90% efficient arm
 
 <h4>Back</h4>
+
+* Feather Wings: +60% move speed per set of wings
+* Tentacle Cluster: Each cluster acts like a 50% efficient arm
+* Musculature Braces: 15+ carrying capacity, +10% melee damage modifier (per set)
+
+<h4>Jaw</h4>
+
+* Distendable Jaw: +80% efficiency, eat 70% faster, +5% social impact
+* Venomous Fangs: adds a poisonous bite
