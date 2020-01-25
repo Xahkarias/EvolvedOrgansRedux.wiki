@@ -1,5 +1,8 @@
 <h4>This serves as a more exhaustive compatibility list of mods, and what "compatibility" means for each one. </h4>
 
+*  As a general note, all of these listed mods should be placed **before** EvolvedOrgansRedux.
+*  If you use [Mod Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=1507748539), then EvolvedOrgans will complain if placed in a wrong location relative to other mods.
+
 <h1>Content Mods</h1>
 
 
