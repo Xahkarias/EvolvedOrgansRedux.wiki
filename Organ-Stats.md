@@ -15,8 +15,8 @@ This page contains the stats for each organ [This indicates what mod you need ru
 <h2>Critical Organs</h2>
 
 * Triwoven Primary Heart: +100% efficiency.
-* Triple Filter Pass Kidney: +80% efficiency, 15% toxic resistance (per kidney) with **[Dub's Hygiene]** also -15% thirst fall rate (per kidney).
-* Nano-Alveoli Lung: +80% efficiency, 10% toxic resist (per lung).
+* Triple Filter Pass Kidney: +80% efficiency, -15% toxic sensitivity (per kidney) with **[Dub's Hygiene]** also -15% thirst fall rate (per kidney).
+* Nano-Alveoli Lung: +80% efficiency, -10% toxic sensitivity (per lung).
 * Multichamber Stomach: +80% efficiency, 20% slower hunger fall rate, immunity to food poisoning.
 * Quadlobe Liver: +80% efficiency, +10% immunity gain speed, 10% slower rest fall rate.
 
@@ -75,3 +75,18 @@ Note: Carrying capacity is sometimes bugged, I recommend getting a mod to fix it
 * Multilayered Dermal Plating: Medium armor buffs, +slight insulation against cold and heat
 * Flame Retardant Skin: Light armor buffs, -85% flammability, very high heat insulation
 * Variable Insultion Skin: Light armor, moderate hot and cold insulation
+
+<h2>Abdomen</h2>
+<h4>Note: There are 4 slots: two chest cavities and two abdomen cavities. The abdomen cavities do not care what is inside them, but the chest cavities do (ie: an extra lung can be installed in the left chest cavity, but not the right)
+Thus this format will be used to show availability: NAME(LRA), where if it has an L, that means left chest works, R is right chest, and A is any abdomen slot</h4>
+
+* Extra Nano-Filter Lung (L): +60% breathing, -50% toxic sensitivity
+* Auxiliary Heart (R): 50% blood pumping, +15% moving
+* Combat Serum Gland (A): +2% melee dodge and hit change, -10% melee cooldown
+* Hormone Regulator (LRA): -20 mental break threshold
+* Lymphatic Profiterator (LRA): +40% immunity gain speed, immune to infections, flue, plague. malaria, and sleeping sickness
+* Radiation Suppressor (LRA) **[Rimatomics]**: -40% radiation, needs 15% more food
+
+<h2>Other</h2>
+
+* Efficient Copulation Extremity **[Birds and the Bees]**: +100% efficiency
