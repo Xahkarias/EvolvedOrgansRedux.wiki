@@ -11,6 +11,6 @@ These collection of pages will contain FAQ, elaborations on the mod content itse
 <h2>Credits:</h2>
 
 * Xahkarias: Original creator and contributor
-* Jetharius: Co-author and contributor
+* Jetharius: Contributor to the previous iteration of the mod
 * KongMD: Big help with questions
 * All the modders who make the frameworks that made this mod possible
