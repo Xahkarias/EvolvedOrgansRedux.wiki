@@ -27,6 +27,8 @@
 * [Prosthetic Combat Framework](https://steamcommunity.com/workshop/filedetails/?id=1826357123): Currently adds only 2 ranged weapon organs, but **I have lots of plans in the near future that use this mod.**
 * [Dub's Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268): Makes the evolved kidneys decrease how fast the thirst bar drops. Unfortunately, I cannot modify how long it takes for a pawn to get dirty/use the restroom, these stats are not easily accessible.
 * [NightVision](https://steamcommunity.com/sharedfiles/filedetails/?id=1464989530): Pawns with evolved eyes have night vision. Thus they are not adversely affected by the dark or bright light.
+* [Supreme Melee](https://steamcommunity.com/sharedfiles/filedetails/?id=1841138974): Pawns using tri-plated limb can now deflect both melee and projectile attacks. Chance stacks with each limb.
+
 
 <h2>Compatible</h2>
 <h4>Note: this section serves to list mods that people have asked for compatibility status, and have verified to work without extra patching. This section is only expanded when people request information</h4>
@@ -51,7 +53,7 @@
 <h1>Humanoid Race Mods</h1>
 <h4>General Warning: DO NOT add EvolvedOrgansRedux to any save midgame with other races installed. People will explode. This is your final warning.</h4>
 
-<h2>Patched by us</h2>
+<h2>Patched by me</h2>
 
 * [Leeani Playable Race](https://steamcommunity.com/sharedfiles/filedetails/?id=1542414306)
 * [Avali Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=1732147907)
@@ -68,12 +70,14 @@
 * [Orassans](https://steamcommunity.com/sharedfiles/filedetails/?id=1416483638)
 * [Oni of the Rim](https://steamcommunity.com/sharedfiles/filedetails/?id=1632244750)
 * [Rabbie The Moonrabbit race](https://steamcommunity.com/workshop/filedetails/?id=1837246563)
-* [Kijin Race 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=1918120749)
+* [Kijin Race 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=1918120749): Also compatible with the old version
 * [Arachne Race](https://steamcommunity.com/sharedfiles/filedetails/?id=1589454687)
 * [Half-Dragons](https://steamcommunity.com/sharedfiles/filedetails/?id=1840577145)
+* [Gerzee Race](https://steamcommunity.com/sharedfiles/filedetails/?id=1783636077): Eye stalks use the multispectrum eye.
+* [Xenohumans - Gen-spliced Xenos on the Rim](https://steamcommunity.com/sharedfiles/filedetails/?id=1647782348)
 
-<h2>Compatible Without Patches: Validated by us</h2>
-<h4>Note: this may be invalidated if the other mod author makes changes that break stuff (chance is low, but gotta warn you). Also, many other race mods fall under the compatible without patches category, but these are ones that we have personally tested.</h4>
+<h2>Compatible Without Patches: Validated by me</h2>
+<h4>Note: this may be invalidated if the other mod author makes changes that break stuff (chance is low, but gotta warn you). Also, many other race mods fall under the compatible without patches category, but these are ones that I have personally tested.</h4>
 
 * [Warhammer: Deathjacks](https://steamcommunity.com/sharedfiles/filedetails/?id=1733501512)
 * [Hisa Faction](https://steamcommunity.com/workshop/filedetails/?id=1617772184)
