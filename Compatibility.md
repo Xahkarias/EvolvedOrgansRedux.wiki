@@ -18,7 +18,7 @@
 <h2>Enhanced Compatibility (adds new organs/features)</h2>
 
 * [Humanoid Races Framework 2.0](https://steamcommunity.com/workshop/filedetails/?id=839005762): Some humanoid races are compatible out of the gate, but this is only if the race is not that different from a normal pawn. Any other races will have to be patched. Scroll down for individual race compatibility.
-* [Elite Bionics Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1665403571): All evolved organs get added HP values. *Everything*. Well except the brain, which gets a new special organ that does that (normal evolved organs do not confer HP buff)
+* [Elite Bionics Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1665403571): All evolved organs get added HP values. *Everything*. 
 * [Rah's Bionics and Surgery Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=850428056): All evolved organs must be refrigerated. I admit, this patch was slightly rushed, I should add slight rejection mechanics to all organs, but that is a bit lower on the priority list.
 * [The Birds and the Bees](https://steamcommunity.com/sharedfiles/filedetails/?id=751049133): Adds an evolved version of the reproductive organs. I refuse to comment on how this would actually physically look/work.
 * [Swimming Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=1542399915): Adds webbed legs that drastically increase swim speed. Note: this mod sometimes confers stuttering when you order a pawn through water, this is a known issue with Swimming Kit itself and I have no relation to it.
