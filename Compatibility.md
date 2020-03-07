@@ -8,7 +8,7 @@
 
 <h2>High Synergy</h2>
 
-* [**Questionable Ethics Enhanced**](https://steamcommunity.com/sharedfiles/filedetails/?id=1787359789): **Highly Recommended** We work closely with KongMD on making sure our mods work well together. With QEE installed: 
+* [**Questionable Ethics Enhanced**](https://steamcommunity.com/sharedfiles/filedetails/?id=1787359789): **Highly Recommended** I work closely with KongMD on making sure our mods work well together. With QEE installed: 
   * Evolved organs will no longer use my own bench, but instead use QEE's organ vat for growing. 
   * Organs will also use QEE's nutrient solution and protein mash instead of my proteins, however they will still require mechanite slurry. 
   * QEE's protein mash gets a new recipe to create with humanoid meat that is more efficient than the normal recipe
@@ -21,12 +21,8 @@
 * [Elite Bionics Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1665403571): All evolved organs get added HP values. *Everything*. 
 * [Rah's Bionics and Surgery Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=850429707): All evolved organs must be refrigerated. I admit, this patch was slightly rushed, I should add slight rejection mechanics to all organs, but that is a bit lower on the priority list.
 * [The Birds and the Bees](https://steamcommunity.com/sharedfiles/filedetails/?id=751049133): Adds an evolved version of the reproductive organs. I refuse to comment on how this would actually physically look/work.
-* [Swimming Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=1542399915): Adds webbed legs that drastically increase swim speed. Note: this mod sometimes confers stuttering when you order a pawn through water, this is a known issue with Swimming Kit itself and I have no relation to it.
 * [Rimatomics](https://steamcommunity.com/sharedfiles/filedetails/?id=1127530465): Adds a radiation suppressor, that when stacked, can completely protect a pawn from radiation. Does increase how much food they consume though.
-* [Verb Expansion Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1819780093): Currently adds only a smokepop organ, but **I have lots of plans in the near future that use this mod.**
-* [Prosthetic Combat Framework](https://steamcommunity.com/workshop/filedetails/?id=1826357123): Currently adds only 2 ranged weapon organs, but **I have lots of plans in the near future that use this mod.**
 * [Dub's Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268): Makes the evolved kidneys decrease how fast the thirst bar drops. Unfortunately, I cannot modify how long it takes for a pawn to get dirty/use the restroom, these stats are not easily accessible.
-* [NightVision](https://steamcommunity.com/sharedfiles/filedetails/?id=1464989530): Pawns with evolved eyes have night vision. Thus they are not adversely affected by the dark or bright light.
 * [Supreme Melee](https://steamcommunity.com/sharedfiles/filedetails/?id=1841138974): Pawns using tri-plated limb can now deflect both melee and projectile attacks. Chance stacks with each limb.
 
 
