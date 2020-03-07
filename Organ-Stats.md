@@ -9,8 +9,6 @@ This page contains the stats for each organ [This indicates what mod you need ru
 * High Pressure Pincer: -20% to normal arm, allows for medium damage armor piercing melee.
 * Sonic Impact Mace: -60% to normal arm, allows for a disorienting melee attack.
 * Tri-Plated Limb: -40% to normal arm, gives blunt, sharp, and heat armor stats.  With **[Supreme Melee]** gives chance to deflect melee and projectile attacks (chance stacks per limb)
-* Voracious Maggot Bolter **[Prosthetic Combat Framework]**: -80% to normal arm, fires rapid weak maggot minigun shots.
-* Venom Crystal Cannon **[Prosthetic Combat Framework]**: -80% to normal arm, fires anti-tank crystal shot.
 * Rending Claw: +60% compared to a normal arm at manipulation. Respectable melee damage
 
 <h2>Critical Organs</h2>
@@ -28,7 +26,7 @@ This page contains the stats for each organ [This indicates what mod you need ru
 
 <h2>Other Vanilla Organs</h2>
 
-* Multispectrum Eye: +80% efficiency, -10% aiming delay, +2% shooting accuracy (per eye). With **[Nightvision]** these provide full nightvision without photo-sensitivity.
+* Multispectrum Eye: +80% efficiency, -10% aiming delay, +2% shooting accuracy (per eye)
 * Micro-Analyzer Nose: +80% efficiency, +20% plant work speed, +40% animal train chance, +20% animal tame chance.
 * Multifrequency Ear: +80% efficiency, +2% melee dodge chance (per ear)
 * Neuro-Accelerated Spine: +15% global workspeed
@@ -39,7 +37,6 @@ Note: Carrying capacity is sometimes bugged, I recommend getting a mod to fix it
 
 * Reinforced Leg: +80% efficiency (so 1.8x speed with two), +5 Carry capacity (per leg)
 * Grasping Leg: +20% efficiency, but acts like a 40% efficient arm
-* Hydrophobic Webbed Leg **[Swimming Kit]**: +20% efficiency, but adds 3.5 swim speed (per leg)
 
 <h4>Tail</h4>
 
