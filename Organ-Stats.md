@@ -39,6 +39,7 @@ Note: Carrying capacity is sometimes bugged, I recommend getting a mod to fix it
 
 * Reinforced Leg: +80% efficiency (so 1.8x speed with two), +5 Carry capacity (per leg)
 * Grasping Leg: +20% efficiency, but acts like a 40% efficient arm
+* Ossified Bone Saber Leg: No efficiency change, allows for a very deadly melee attack (slightly weaker than arm version).
 
 <h4>Tail</h4>
 
