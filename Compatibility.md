@@ -56,7 +56,7 @@
 
 * [Leeani Playable Race](https://steamcommunity.com/sharedfiles/filedetails/?id=1542414306)
 * [Avali Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=1732147907)
-* [Kurin, the Three Tailed Fox](https://steamcommunity.com/sharedfiles/filedetails/?id=1662412040)
+* [Kurin, the Three Tailed Fox](https://steamcommunity.com/sharedfiles/filedetails/?id=2017497260)
 * [Racc Race](https://steamcommunity.com/sharedfiles/filedetails/?id=940371232)
 * [Vulpine Race](https://steamcommunity.com/sharedfiles/filedetails/?id=947861311)
 * [NewRatkinPlus](https://steamcommunity.com/workshop/filedetails/?id=1578693166)
