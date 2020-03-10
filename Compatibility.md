@@ -38,7 +38,7 @@
 
 <h2>Work in Progress: Assume Incompatible For Now</h2>
 
-* [Combat Extended: Fast Track Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1865597143): One of my top priorities to get working, am working with the CE:FT team to write a balanced patch.
+* [Combat Extended: Fast Track Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1865597143): One of my top priorities to get working, waiting for them to get a 1.1 version out first.
 
 <h2>Incompatible</h2>
 
