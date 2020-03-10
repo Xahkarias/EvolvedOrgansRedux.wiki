@@ -20,9 +20,9 @@ Potentially, put in a request at the github.
 
 
 <h5>"Can I build a patch for my mod to use Evolved Organs in some capacity?"</h5>
-Sure, please let Xahkarias or Jetharius know so we can adjust our compatibility list accordingly.
+Sure, please let me know so I can adjust the compatibility list accordingly.
 
 
 <h5>"Can I help contribute to Evolved Organs?"</h5>
-Sure, make a fork on the github, tinker around and toy with what you want. Make a pull request with your changes. Please make sure to comment your code. If Xahkarias approves the pull request, it will be merged into the dev branch for testing and rolled out during the next steam drop.
-If your an artist looking to contribute, we could use some sprites for the organs in the near future. Contact us via steam, discord or the github and we'd appreciate working with you.
+Sure, make a fork on the github, tinker around and toy with what you want. Make a pull request with your changes. Please make sure to comment your code. If I approve the pull request, it will be merged into the dev branch for testing and rolled out during the next steam drop.
+If your an artist looking to contribute, I could use some sprites for the organs in the near future. Contact me via steam, discord or the github and I'd  appreciate working with you.
