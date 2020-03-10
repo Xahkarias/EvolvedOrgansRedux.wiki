@@ -12,6 +12,8 @@ This page contains the stats for each organ [This indicates what mod you need ru
 * Voracious Maggot Bolter **[Prosthetic Combat Framework]**: -80% to normal arm, fires rapid weak maggot minigun shots.
 * Venom Crystal Cannon **[Prosthetic Combat Framework]**: -80% to normal arm, fires anti-tank crystal shot.
 * Rending Claw: +60% compared to a normal arm at manipulation. Respectable melee damage
+* Cryogenic Slime Cannon **[Prosthetic Combat Framework]**: -80% to normal arm, fires slime blobs that cause frostbite on hit (decent at ignoring armor).
+* Impulse Shock Blaster **[Prosthetic Combat Framework]**: -80% to normal arm, fires shock blasts that don't do damage, but stuns organic and mechanical targets alike.
 
 <h2>Critical Organs</h2>
 
