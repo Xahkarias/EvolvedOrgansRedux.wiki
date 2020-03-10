@@ -34,7 +34,7 @@
 
 * [Dual Wield](https://steamcommunity.com/sharedfiles/filedetails/?id=1628211313): No interaction. A pawn can only use two weapons in dual wield, no matter how many arms it has. Sorry :(
 * [A Dog Said](https://steamcommunity.com/sharedfiles/filedetails/?id=746425621): No interaction. **_yet_**
-* [Expanded Prosthetics and Organ Engineering](https://steamcommunity.com/sharedfiles/filedetails/?id=1949064302): No interaction. Note this is the forked version
+* [Expanded Prosthetics and Organ Engineering](https://steamcommunity.com/sharedfiles/filedetails/?id=1949064302): My brain implants do not require their brain surgery research in order to work, otherwise no interaction
 
 <h2>Work in Progress: Assume Incompatible For Now</h2>
 
