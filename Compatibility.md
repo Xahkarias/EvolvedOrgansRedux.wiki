@@ -78,6 +78,7 @@
 <h2>Compatible Without Patches: Validated by me</h2>
 <h4>Note: this may be invalidated if the other mod author makes changes that break stuff (chance is low, but gotta warn you). Also, many other race mods fall under the compatible without patches category, but these are ones that I have personally tested.</h4>
 
+* [O21: Stargate](https://steamcommunity.com/sharedfiles/filedetails/?id=1998203184): Jaffa race works properly
 * [Warhammer: Deathjacks](https://steamcommunity.com/sharedfiles/filedetails/?id=1733501512)
 * [Hisa Faction](https://steamcommunity.com/workshop/filedetails/?id=1617772184)
 * [RimEffect - Asari of the Rims](https://steamcommunity.com/sharedfiles/filedetails/?id=1204011879)
