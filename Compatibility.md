@@ -50,9 +50,9 @@
 
 
 <h1>Humanoid Race Mods</h1>
-<h4>General Warning: DO NOT add EvolvedOrgansRedux to any save midgame with other races installed. People will explode. This is your final warning.</h4>
+<h4>General Warning: DO NOT add EvolvedOrgansRedux to any save midgame with other races installed. People will explode. This is your final warning. (Or you could dev mode them back to being alive)</h4>
 
-<h2>Patched by me</h2>
+<h2>Patched by me (note that with the transition to 1.1, some of these may break, I assume they work until proven otherwise)</h2>
 
 * [Leeani Playable Race](https://steamcommunity.com/sharedfiles/filedetails/?id=1542414306)
 * [Avali Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=1732147907)
