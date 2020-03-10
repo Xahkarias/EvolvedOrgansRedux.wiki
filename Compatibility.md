@@ -14,7 +14,7 @@
   * QEE's protein mash gets a new recipe to create with humanoid meat that is more efficient than the normal recipe
   * My research tree is redone, with the protein research disappearing and any links to it going to QEE's protein research (you will need to now do QEE research before going down my path). The research that used to unlock the organ growing bench now unlocks nothing and is a gatekeeper to the rest of my research, but now requires QEE's organ vat research to grow, but is compensated by only taking costing 1 (yes only 1) research point.
   * Pawns with evolved organs will have those organs preserved in their genome template, so that future clones will have those organs.
-* [**Prosthetic Combat Framework**](https://steamcommunity.com/sharedfiles/filedetails/?id=2011169338): Adds (currently 2 but will be more) ranged weapons that you can graft onto your pawn.
+* [**Prosthetic Combat Framework**](https://steamcommunity.com/sharedfiles/filedetails/?id=2011169338): Adds (currently 4 but will be more) ranged weapons that you can graft onto your pawn.
 
 
 <h2>Enhanced Compatibility (adds new organs/features)</h2>
@@ -26,6 +26,7 @@
 * [Rimatomics](https://steamcommunity.com/sharedfiles/filedetails/?id=1127530465): Adds a radiation suppressor, that when stacked, can completely protect a pawn from radiation. Does increase how much food they consume though.
 * [Dub's Bad Hygiene](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268): Makes the evolved kidneys decrease how fast the thirst bar drops. Unfortunately, I cannot modify how long it takes for a pawn to get dirty/use the restroom, these stats are not easily accessible.
 * [Supreme Melee](https://steamcommunity.com/sharedfiles/filedetails/?id=1841138974): Pawns using tri-plated limb can now deflect both melee and projectile attacks. Chance stacks with each limb.
+* [Swimming Kit](https://steamcommunity.com/sharedfiles/filedetails/?id=1542399915): Adds webbed legs that drastically increase swim speed. Note: this mod sometimes confers stuttering when you order a pawn through water, this is a known issue with Swimming Kit itself and I have no relation to it.
 
 
 <h2>Compatible</h2>
@@ -38,7 +39,7 @@
 <h2>Work in Progress: Assume Incompatible For Now</h2>
 
 * [Combat Extended: Fast Track Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=1865597143): One of my top priorities to get working, am working with the CE:FT team to write a balanced patch.
-.
+
 <h2>Incompatible</h2>
 
 * Nothing! (so far)
