@@ -5,7 +5,9 @@
 Are you using a custom race? If so, it's not compatible, put in a race request on the issues
 If not double check your research, access and availability of medicine/organs/etc in your stockpiles. If you still continue to have issues something is borked, put in a bug request in the github instead.
 
-
+<h5>"What about adding mid-save?"</h5>
+Pawns without any existing health conditions will be fine. Anyone with a health condition will have lots of body parts missing, However most of these are just my extra slots for new organs, so having them be missing is alright. However, some implants like anything on the legs will be shuffled. 
+Ex: I tested giving a pawn archotech legs, eyes, and arms. Upon adding my mod, all the extra slots that I add show as missing, but the waist and legs are now removed. The tag for archotech legs went to the left femur and right lower shoulder. This however, can be fixed with use of the dev mode's remove hediff and add hediff controls.
 <h5>"I can't find where to craft Proteins/Slurry/Meat/EVOrgans"</h5>
 Read above. If you are still having issues, double check your research and/or the item description, if that doesn't seem to help you, post in the comment section or put in a question request on the github.
 
