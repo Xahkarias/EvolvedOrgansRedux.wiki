@@ -54,6 +54,7 @@ Note: Carrying capacity is sometimes bugged, I recommend getting a mod to fix it
 * Feather Wings: +60% move speed per set of wings
 * Tentacle Cluster: Each cluster acts like a 50% efficient arm
 * Musculature Braces: 15+ carrying capacity, +10% melee damage modifier (per set)
+* Spore Cannon **[Prosthetic Combat Framework]**: Adds a back mounted rocket launcher.
 
 <h4>Jaw</h4>
 
@@ -62,7 +63,8 @@ Note: Carrying capacity is sometimes bugged, I recommend getting a mod to fix it
 
 <h4>Sternum</h4>
 
-* Shrouding Spore Cyst **[VEF]**: multi-use smokepop belt 
+* Reactive Shimmerworms **[Royalty]**: Needs Techprint. Grants invisibility to the host upon taking damage
+* The Norn Crown **[Royalty]**: Needs Techprint. Changes the mood of pawns around the host depending on the mood of the host
 
 <h2>Skeletal Parts</h2>
 <h4>Skull</h4>
@@ -90,6 +92,7 @@ Thus this format will be used to show availability: NAME(LRA), where if it has a
 * Hormone Regulator (LRA): -20 mental break threshold
 * Lymphatic Profiterator (LRA): +40% immunity gain speed, immune to infections, flue, plague. malaria, and sleeping sickness
 * Radiation Suppressor (LRA) **[Rimatomics]**: -40% radiation, needs 15% more food
+* Ra's Vacoule (A): Stops any age related hediffs
 
 <h2>Other</h2>
 
