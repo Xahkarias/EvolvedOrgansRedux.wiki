@@ -12,5 +12,6 @@ These collection of pages will contain FAQ, elaborations on the mod content itse
 
 * Xahkarias: Original creator and contributor
 * Jetharius: Contributor to the previous iteration of the mod
+* tunajjang: Korean translator
 * KongMD: Big help with questions
 * All the modders who make the frameworks that made this mod possible
