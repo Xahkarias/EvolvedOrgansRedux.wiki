@@ -17,7 +17,7 @@ This page contains the stats for each organ [This indicates what mod you need ru
 
 <h2>Critical Organs</h2>
 
-* Triwoven Primary Heart: +100% efficiency.
+* Triwoven Primary Heart: +100% efficiency. -30% to bleeding
 * Triple Filter Pass Kidney: +80% efficiency, -15% toxic sensitivity (per kidney) with **[Dub's Hygiene]** also -15% thirst fall rate (per kidney).
 * Nano-Alveoli Lung: +80% efficiency, -10% toxic sensitivity (per lung).
 * Multichamber Stomach: +80% efficiency, 20% slower hunger fall rate, immunity to food poisoning.
@@ -65,12 +65,15 @@ Note: Carrying capacity is sometimes bugged, I recommend getting a mod to fix it
 
 * Reactive Shimmerworms **[Royalty]**: Needs Techprint. Grants invisibility to the host upon taking damage
 * The Norn Crown **[Royalty]**: Needs Techprint. Changes the mood of pawns around the host depending on the mood of the host
+* Reinforced Tortoise Shell: Needs Techprint. Slows host by 20%, reduces all incoming damage by 20%
+* Plague Lesions: Needs Techprint. Inflicts superplague on melee attackers once host takes damage. The host is also immune to the superplague.
 
 <h2>Skeletal Parts</h2>
 <h4>Skull</h4>
 
 * Interference Shielding: Immunity to psychic effects
 * Cranial Plating: Small armor buffs
+* Psychic Resonance Tissue **[Royalty]**: Increases psychic sensitivity by 80%
 
 <h4>Ribcage</h4>
 
